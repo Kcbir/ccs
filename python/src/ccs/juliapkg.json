@@ -1,0 +1,10 @@
+{
+  "julia": "^1.10",
+  "packages": {
+    "CCS": {
+      "uuid": "32e60212-7802-502b-8259-80f1d766d186",
+      "path": "julia/CCS",
+      "dev": true
+    }
+  }
+}
